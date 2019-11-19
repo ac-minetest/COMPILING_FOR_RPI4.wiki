@@ -42,7 +42,7 @@ libogg-dev libvorbis-dev libopenal-dev libhiredis-dev libcurl3-dev`
 
 		`cd AC/source/src`
 
-	change makefile compiler with:
+   change makefile compiler with:
 
 		`sudo sed -i "s/clang++/g++/g" Makefile`
 
