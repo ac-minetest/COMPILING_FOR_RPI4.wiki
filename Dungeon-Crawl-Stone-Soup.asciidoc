@@ -2,10 +2,13 @@ dungeon crawl stone soup(~30 min)
 
 download source
         https://crawl.develz.org/release/0.24/stone_soup-0.24.0.tar.xz
+
 get dependencies
 	sudo apt-get install build-essential libncursesw5-dev bison flex liblua5.1-0-dev libsqlite3-dev libz-dev pkg-config python-yaml libsdl2-image-dev libsdl2-mixer-dev libsdl2-dev libfreetype6-dev libpng-dev ttf-dejavu-core
+
 to compile console version:
 	make
+
 to compile tiles version:	
 	make TILES=y
 
