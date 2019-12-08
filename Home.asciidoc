@@ -74,17 +74,21 @@ https://i.postimg.cc/8c7hKJYg/2019-11-19-154726-1280x720-scrot.png
 
 5.INSTALL: sudo make install-strip
 
-# 4 Angband roguelike
+# 4 Angband roguelike with graphics tiles
 
-        0. download source code:
+        1. download source code:
 		https://rephial.org/downloads/4.2/angband-4.2.0.tar.gz
+		
 	2.first run in Angband folder to create makefile for your system
-		./autogen.sh 
+		./autogen.sh
+		 
 	3.run
 		./configure --enable-curses=no --enable-x11=no --with-no-install --enable-sdl
 	to customize make to use sdl only
+	
 	4. compile with ( should take less than 1 minute)
 		make
+		
 	5. binary is created inside /src. to run game with tiles just run
 		./angband
 	and then click right-top on 'Options' and select tiles
