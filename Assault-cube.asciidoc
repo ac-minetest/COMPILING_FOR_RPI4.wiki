@@ -1,0 +1,28 @@
+# 2. Assault Cube 
+
+1. check additional libraries installed
+
+		`sudo apt-get install libsdl1.2debian libsdl-image1.2 zlib1g libogg0 libvorbis0a libopenal1`
+
+2. clone Assault Cube repository to a folder called AC 
+
+		`git clone https://github.com/assaultcube/AC.git`
+
+3. change directory:
+
+		`cd AC/source/src`
+
+   change makefile compiler with:
+
+		`sudo sed -i "s/clang++/g++/g" Makefile`
+
+4. build and install
+
+		`make install`
+
+5. DONE. run with from AC folder with command 
+
+	`./bin_unix/native_client --home=/home/pi/.assaultcube/v1.2next --init -t`
+
+SCREENSHOT:
+https://i.postimg.cc/8c7hKJYg/2019-11-19-154726-1280x720-scrot.png
