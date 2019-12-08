@@ -1,5 +1,7 @@
 1. download source code:
 	https://rephial.org/downloads/4.2/angband-4.2.0.tar.gz
+   install dependencies
+        apt-get install autoconf gcc libc6-dev libncurses5-dev libx11-dev libsdl1.2-dev libsdl-ttf2.0-dev libsdl-mixer1.2-dev libsdl-image1.2-dev
 	
 2.first run in Angband folder to create makefile for your system
 	./autogen.sh
