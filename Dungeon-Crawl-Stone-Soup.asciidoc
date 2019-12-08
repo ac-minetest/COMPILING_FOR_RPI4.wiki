@@ -1,15 +1,15 @@
-dungeon crawl stone soup(~30 min)
+### dungeon crawl stone soup(~30 min)
 
-download source
+1.download source
         https://crawl.develz.org/release/0.24/stone_soup-0.24.0.tar.xz
 
-get dependencies
+2.get dependencies
 	sudo apt-get install build-essential libncursesw5-dev bison flex liblua5.1-0-dev libsqlite3-dev libz-dev pkg-config python-yaml libsdl2-image-dev libsdl2-mixer-dev libsdl2-dev libfreetype6-dev libpng-dev ttf-dejavu-core
 
-to compile console version:
+3.1 to compile console version:
 	make
 
-to compile tiles version:	
+3.2 to compile tiles version:	
 	make TILES=y
 
-to run webtiles server look into /source/webserver, there is python server (needs tornado for python installed)	
+4. to run webtiles server look into /source/webserver, there is python server (needs tornado for python installed)	
