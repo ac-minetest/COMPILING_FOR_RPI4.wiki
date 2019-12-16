@@ -1,12 +1,21 @@
 Nethack 3.6.1
 
 0. get sources
+
 	https://nethack.org/download/3.6.3/nethack-363-src.tgz
+
 	and unpack them
+
 1. create makefile by going into Nethack folder and  
+
 	cd sys/unix
+
 	sh setup.sh hints/linux
+
 3.  go back to Nethack folder (cd ../.. ) and compile: 
+
     	make all 
+
     Install files ( binary, savegames, tiles...) will be in ~/nh :
+
     	make install
