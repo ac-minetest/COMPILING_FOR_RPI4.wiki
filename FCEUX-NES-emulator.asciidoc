@@ -1,0 +1,14 @@
+INSTRUCTIONS:
+
+1. download sources https://github.com/TASVideos/fceux
+
+2. install prerequisites
+
+   https://github.com/TASVideos/fceux/blob/master/README
+
+3. go to main folder and run command to build:
+
+   scons RELEASE=1 OPENGL=1
+
+   (around 6 minutes to compile)   
+
