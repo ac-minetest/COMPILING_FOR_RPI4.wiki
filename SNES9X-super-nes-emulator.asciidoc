@@ -1,4 +1,20 @@
-SNES9X emulator with sound
+A) BUILD USING MESON AND GTK+3:
+
+1.install gtk+3 AND meson build system:
+	sudo apt-get install libgtk-3-dev meson
+	
+2.cd gtk:
+	sudo apt-get install libgtk-3-dev
+	
+3.cd build:
+	ninja
+
+4.--> binary snes9x-gtk
+
+
+ SNES9X emulator with sound
+
+B) MAKE BUILD
 
 1. get sources:
 	https://github.com/snes9xgit/snes9x
