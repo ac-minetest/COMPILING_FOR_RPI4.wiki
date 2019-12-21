@@ -6,7 +6,7 @@ A) BUILD USING MESON AND GTK+3:
 	sudo apt-get install libgtk-3-dev meson
 	
 2.cd gtk:
-	sudo apt-get install libgtk-3-dev
+	meson build --prefix=/usr --buildtype=release --strip
 	
 3.cd build:
 	ninja
