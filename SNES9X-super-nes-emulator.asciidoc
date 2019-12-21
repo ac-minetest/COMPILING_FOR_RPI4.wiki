@@ -17,14 +17,14 @@ A) BUILD USING MESON AND GTK+3:
 4.--> binary snes9x-gtk
 
 
-B) MAKE BUILD
+B) MAKE BUILD ( less options, how to enable scaling?...)
 
 1. get sources:
 	https://github.com/snes9xgit/snes9x
 
 2. go to /unix folder and run
 
-	./configure --enable-gzip --enable-sound --enable-neon --enable-jma
+	./configure --enable-sound
 
 3. run make
   (around 6 min)
