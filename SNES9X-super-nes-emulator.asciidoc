@@ -1,4 +1,6 @@
- SNES9X emulator with sound
+### SNES9X emulator with sound
+
+2 ways to build, A gives more features
 
 A) BUILD USING MESON AND GTK+3:
 
