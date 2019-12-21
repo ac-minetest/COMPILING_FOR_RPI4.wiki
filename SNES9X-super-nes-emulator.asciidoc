@@ -1,3 +1,5 @@
+ SNES9X emulator with sound
+
 A) BUILD USING MESON AND GTK+3:
 
 1.install gtk+3 AND meson build system:
@@ -11,8 +13,6 @@ A) BUILD USING MESON AND GTK+3:
 
 4.--> binary snes9x-gtk
 
-
- SNES9X emulator with sound
 
 B) MAKE BUILD
 
@@ -36,7 +36,7 @@ B) MAKE BUILD
 	and then run game using:
 		aoss ./snes9x OPTIONS.. ROM...
 
-ERRORS:
+ERRORS with B) :
 	1.sound not working:
 	
 	Snes9x 1.60 for unix
