@@ -1,0 +1,29 @@
+Mednafen - multi system emulator
+
+0. DEPENDENCIES:
+
+			build-essential
+			pkg-config
+ALSA		libasound2-dev
+SDL 2.0.5+	libsdl2-dev
+libsndfile	libsndfile1-dev
+zlib		zlib1g-dev
+			libsndfile1-dev
+			
+1. GET SOURCES:
+	https://mednafen.github.io/releases/files/mednafen-1.22.2.tar.xz
+
+2. in main folder, run .configure
+
+3. compile with make ( around 40 minutes!)
+
+4. binary is around 100 mb size and its inside /src folder. 
+
+5.SETTINGS:
+
+	config files is created in ~/.mednafen/mednafen.cfg after run,
+	edit setting like:
+		video.fs 1  (for fullscreen)
+		snes.xscale 3.000000 (for nice windowed mode)
+		snes.yscale 3.000000
+		...
