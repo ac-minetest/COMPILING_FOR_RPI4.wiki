@@ -22,8 +22,9 @@ INSTALL: shared library from 'test' folder containing all the built files
 	sudo cp libmupen64plus.so.2.0.0 /usr/local/lib/libmupen64plus.so.2
 
 RUN
+
 	cd mupen64plus-bundle-src-2.5.9/test
 	
 Run with:
 
-	./mupen64plus ~/Downloads/GoldenEye007.z64
+	./mupen64plus ROMFILE
