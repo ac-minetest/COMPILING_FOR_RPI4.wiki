@@ -34,7 +34,7 @@ Run with:
  when using fullscreen -  crash caused in shared library "mupen64plus-video-rice.so"
  if we compile just that using -g argument (edit makefile in mupen64plus-video-rice folder)
  and then  run debugger 
- 	gdb --args ./mupen64plus /tmp/ramdisk/GoldenEye\ 007\ \(U\)\ \[\!\].z64
+ 	gdb --args ./mupen64plus GoldenEye\ 007\ \(U\)\ \[\!\].z64
  it shows error in Video.cpp, function EXPORT void CALL ViWidthChanged(void), in call
  CRender::g_pRender->UpdateClipRectangle();
  what seems to happen is CRender::g_pRender becomes equal to NULL at some point causing crash  
