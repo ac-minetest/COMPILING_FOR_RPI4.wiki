@@ -37,4 +37,18 @@ Run with:
  	gdb --args ./mupen64plus GoldenEye\ 007\ \(U\)\ \[\!\].z64
  it shows error in Video.cpp, function EXPORT void CALL ViWidthChanged(void), in call
  CRender::g_pRender->UpdateClipRectangle();
- what seems to happen is CRender::g_pRender becomes equal to NULL at some point causing crash  
+ what seems to happen is CRender::g_pRender becomes equal to NULL at some point causing crash 
+
+###HOW TO FIX:
+
+in mupen64plus-bundle-src-2.5.9/source/mupen64plus-video-rice/src/OGLGraphicsContext.cpp,
+	inside	bool COGLGraphicsContext::ResizeInitialize(uint32 dwWidth, uint32 dwHeight, BOOL bWindowed )
+	comment out 2 lines to get:
+		if (CoreVideo_ResizeWindow(windowSetting.uDisplayWidth, windowSetting.uDisplayHeight) != M64ERR_SUCCESS)
+			{
+				DebugMessage(M64MSG_ERROR, "Failed to set %i-bit video mode: %ix%i", colorBufferDepth, (int)windowSetting.uDisplayWidth, (int)windowSetting.uDisplayHeight);
+				//CoreVideo_Quit();
+				//return false;
+			}
+
+ 
