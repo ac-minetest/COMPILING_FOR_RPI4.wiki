@@ -29,9 +29,8 @@ Run with:
 
 	./mupen64plus ROMFILE
 
-## NOTES: ERROR! 
- 
- when using fullscreen -  crash caused in shared library "mupen64plus-video-rice.so"
+## NOTES: error when using fullscreen 
+ crash caused in shared library "mupen64plus-video-rice.so"
  if we compile just that using -g argument (edit makefile in mupen64plus-video-rice folder)
  and then  run debugger 
  	gdb --args ./mupen64plus GoldenEye\ 007\ \(U\)\ \[\!\].z64
@@ -39,7 +38,7 @@ Run with:
  CRender::g_pRender->UpdateClipRectangle();
  what seems to happen is CRender::g_pRender becomes equal to NULL at some point causing crash 
 
-###HOW TO FIX:
+### HOW TO FIX:
 
 in mupen64plus-bundle-src-2.5.9/source/mupen64plus-video-rice/src/OGLGraphicsContext.cpp,
 	inside	bool COGLGraphicsContext::ResizeInitialize(uint32 dwWidth, uint32 dwHeight, BOOL bWindowed )
